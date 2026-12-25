@@ -1,2 +1,70 @@
-# LyrionGo-beta
-Beta versions auf the LyrionGo App for Android
+# LyrionGo – test versions
+
+*[Deutsch weiter unten](#deutsch)*
+
+Android app for [Lyrion Music Server](https://lyrion.org) (formerly Logitech Media Server) – **player and remote control in one**: the phone plays as an LMS player itself and controls all other players in the house.
+
+What makes LyrionGo special:
+
+1. **Prefetching:** tracks are loaded completely onto the phone, optionally together with the next tracks of the queue. If the network drops on the go, the music simply keeps playing; once it is back, LMS takes over seamlessly.
+2. **Save offline:** download albums, playlists, folders, queues and single tracks and listen without any server. Saved playlists and folders sync automatically.
+3. **Browse offline and queue downloads:** the library stays browsable without a connection to the server. Whatever you pick to save offline while on the go is queued and downloaded automatically as soon as the server is reachable again.
+
+This repository only contains **test versions** of the app (APK files under [Releases](../../releases)) and is the place for feedback.
+
+## Requirements
+
+- Android 8.0 or newer
+- Lyrion Music Server reachable from the phone (ports 9000 and 3483) – on the go e.g. via a VPN like [Tailscale](https://tailscale.com)
+
+## Install
+
+1. Download the latest APK under [Releases](../../releases) (section "Assets") and open it. Android asks once whether your browser or file manager may install apps.
+2. Play Protect may warn because the app does not come from the Play Store. Each release lists the APK checksum, the signing certificate and all permissions with an explanation.
+3. In the app's settings, enter your server address and tap "Test connection".
+
+Automatic updates: with [Obtainium](https://github.com/ImranR98/Obtainium), add this repository's URL and enable "Include prereleases".
+
+## Feedback and bugs
+
+Please open an [issue](../../issues/new/choose). For playback problems, attach the playback log: Settings → About this app → Playback log → Share.
+
+## License
+
+© 2026 Benjamin Friedrich – all rights reserved. The app is free to use and is provided without any warranty. Bundled open source libraries are licensed under the Apache License 2.0, the Public Suffix List included in OkHttp under the Mozilla Public License 2.0 (listed with the license text in the app under Settings → About this app). LyrionGo is an independent project and is not affiliated with the Lyrion project or Logitech.
+
+---
+
+<a name="deutsch"></a>
+# LyrionGo – Testversionen
+
+Android-App für [Lyrion Music Server](https://lyrion.org) (früher Logitech Media Server) – **Player und Fernbedienung in einem**: Das Handy spielt selbst als LMS-Player und steuert zugleich alle anderen Player im Haus.
+
+Was LyrionGo besonders macht:
+
+1. **Vorausladen:** Titel werden komplett aufs Handy geladen, dazu auf Wunsch die nächsten Titel der Warteschlange. Bricht unterwegs das Netz weg, läuft die Musik einfach weiter; ist es wieder da, übernimmt LMS nahtlos.
+2. **Offline speichern:** Alben, Playlists, Ordner, Warteschlangen und einzelne Titel herunterladen und ganz ohne Server hören. Gespeicherte Playlists und Ordner gleichen sich automatisch ab.
+3. **Offline stöbern und vormerken:** Die Bibliothek bleibt auch ohne Verbindung zum Server durchsuchbar. Was du unterwegs zum Offline-Speichern auswählst, wird vorgemerkt und automatisch geladen, sobald der Server wieder erreichbar ist.
+
+Dieses Repository enthält nur **Testversionen** der App (APK-Dateien unter [Releases](../../releases)) und ist der Ort für Rückmeldungen.
+
+## Voraussetzungen
+
+- Android 8.0 oder neuer
+- Lyrion Music Server, vom Handy aus erreichbar (Port 9000 und 3483) – unterwegs z. B. über ein VPN wie [Tailscale](https://tailscale.com)
+
+## Installation
+
+1. Die neueste APK unter [Releases](../../releases) (Abschnitt „Assets“) herunterladen und öffnen. Android fragt einmalig, ob dein Browser bzw. Dateimanager Apps installieren darf.
+2. Play Protect kann warnen, weil die App nicht aus dem Play Store kommt. Jedes Release nennt Prüfsumme der APK, Signaturzertifikat und alle Berechtigungen mit Erklärung.
+3. In den Einstellungen der App die Server-Adresse eintragen und „Verbindung testen“ antippen.
+
+Automatische Updates: mit [Obtainium](https://github.com/ImranR98/Obtainium) die Adresse dieses Repositorys hinzufügen und „Vorabversionen einbeziehen“ aktivieren.
+
+## Rückmeldungen und Fehler
+
+Bitte ein [Issue](../../issues/new/choose) anlegen. Bei Wiedergabeproblemen das Wiedergabe-Protokoll anhängen: Einstellungen → Über diese App → Wiedergabe-Protokoll → Teilen.
+
+## Lizenz
+
+© 2026 Benjamin Friedrich – alle Rechte vorbehalten. Die Nutzung der App ist kostenlos; sie wird ohne jede Gewährleistung bereitgestellt. Die enthaltenen Open-Source-Bibliotheken stehen unter der Apache License 2.0, die in OkHttp enthaltene Public Suffix List unter der Mozilla Public License 2.0 (Liste mit Lizenztext in der App unter Einstellungen → Über diese App). LyrionGo ist ein unabhängiges Projekt und steht in keiner Verbindung zum Lyrion-Projekt oder zu Logitech.
