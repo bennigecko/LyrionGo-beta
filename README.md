@@ -45,7 +45,7 @@ No access to contacts, location, camera, microphone or your files. No ads, no tr
 
 ## Feedback and bugs
 
-Please open an [issue](../../issues/new/choose). For playback problems, attach the playback log: Settings → About this app → Playback log → Share.
+Please open an [issue](../../issues/new/choose). For playback problems, attach the playback log: Settings → About this app → Playback log → Share. The log is kept only in the phone's memory (the last 400 entries), is never saved to storage and is gone once the app is closed completely. It leaves your phone only if you share it yourself.
 
 ## License
 
@@ -99,7 +99,7 @@ Kein Zugriff auf Kontakte, Standort, Kamera, Mikrofon oder deine Dateien. Keine 
 
 ## Rückmeldungen und Fehler
 
-Bitte ein [Issue](../../issues/new/choose) anlegen. Bei Wiedergabeproblemen das Wiedergabe-Protokoll anhängen: Einstellungen → Über diese App → Wiedergabe-Protokoll → Teilen.
+Bitte ein [Issue](../../issues/new/choose) anlegen. Bei Wiedergabeproblemen das Wiedergabe-Protokoll anhängen: Einstellungen → Über diese App → Wiedergabe-Protokoll → Teilen. Das Protokoll liegt nur im Arbeitsspeicher des Handys (die letzten 400 Einträge), wird nicht gespeichert und ist weg, sobald die App vollständig beendet ist. Es verlässt dein Handy nur, wenn du es selbst teilst.
 
 ## Lizenz
 
