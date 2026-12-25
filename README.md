@@ -15,7 +15,9 @@ This repository only contains **test versions** of the app (APK files under [Rel
 ## Requirements
 
 - Android 8.0 or newer
-- Lyrion Music Server reachable from the phone (ports 9000 and 3483) – on the go e.g. via a VPN like [Tailscale](https://tailscale.com)
+- Lyrion Music Server reachable from the phone (ports 9000 and 3483) – at home over Wi-Fi, on the go through a VPN
+
+> ⚠️ **Never open the LMS ports (9000 and 3483) to the internet**, for example with port forwarding on your router. LMS is made for the home network, and the connection is not encrypted. From outside your home, connect only through a VPN such as [Tailscale](https://tailscale.com). More information: [Stop forwarding your LMS ports to the internet](https://forums.lyrion.org/forum/user-forums/general-discussion/103780-important-stop-forwarding-your-lms-ports-to-the-internet) (Lyrion forum).
 
 ## Install
 
@@ -67,7 +69,9 @@ Dieses Repository enthält nur **Testversionen** der App (APK-Dateien unter [Rel
 ## Voraussetzungen
 
 - Android 8.0 oder neuer
-- Lyrion Music Server, vom Handy aus erreichbar (Port 9000 und 3483) – unterwegs z. B. über ein VPN wie [Tailscale](https://tailscale.com)
+- Lyrion Music Server, vom Handy aus erreichbar (Port 9000 und 3483) – zu Hause im WLAN, unterwegs über ein VPN
+
+> ⚠️ **Gib die LMS-Ports (9000 und 3483) niemals im Internet frei**, etwa über eine Portweiterleitung im Router. LMS ist für das Heimnetz gemacht, und die Verbindung ist nicht verschlüsselt. Verbinde dich von außerhalb nur über ein VPN wie [Tailscale](https://tailscale.com). Mehr dazu: [Stop forwarding your LMS ports to the internet](https://forums.lyrion.org/forum/user-forums/general-discussion/103780-important-stop-forwarding-your-lms-ports-to-the-internet) (Lyrion-Forum, englisch).
 
 ## Installation
 
