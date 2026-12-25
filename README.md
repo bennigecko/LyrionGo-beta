@@ -25,6 +25,22 @@ This repository only contains **test versions** of the app (APK files under [Rel
 
 Automatic updates: with [Obtainium](https://github.com/ImranR98/Obtainium), add this repository's URL and enable "Include prereleases".
 
+## Permissions
+
+| Permission | Why |
+|---|---|
+| `INTERNET` | Connect to your LMS server |
+| `ACCESS_NETWORK_STATE` | Detect Wi-Fi vs. mobile data |
+| `WAKE_LOCK` | Keep playing with the screen off |
+| `FOREGROUND_SERVICE` | Run playback/downloads in the background |
+| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Background playback |
+| `FOREGROUND_SERVICE_DATA_SYNC` | Background offline downloads |
+| `POST_NOTIFICATIONS` | Player and download notifications |
+| `RECEIVE_BOOT_COMPLETED` | Resume scheduled sync after restart (WorkManager) |
+| `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Internal, app-only (added by Android libraries) |
+
+No access to contacts, location, camera, microphone or your files. No ads, no tracking. Every release lists the permissions read from that exact APK.
+
 ## Feedback and bugs
 
 Please open an [issue](../../issues/new/choose). For playback problems, attach the playback log: Settings → About this app → Playback log → Share.
@@ -60,6 +76,22 @@ Dieses Repository enthält nur **Testversionen** der App (APK-Dateien unter [Rel
 3. In den Einstellungen der App die Server-Adresse eintragen und „Verbindung testen“ antippen.
 
 Automatische Updates: mit [Obtainium](https://github.com/ImranR98/Obtainium) die Adresse dieses Repositorys hinzufügen und „Vorabversionen einbeziehen“ aktivieren.
+
+## Berechtigungen
+
+| Berechtigung | Wofür |
+|---|---|
+| `INTERNET` | Verbindung zu deinem LMS-Server |
+| `ACCESS_NETWORK_STATE` | WLAN oder Mobilfunk erkennen |
+| `WAKE_LOCK` | Wiedergabe bei ausgeschaltetem Bildschirm |
+| `FOREGROUND_SERVICE` | Wiedergabe und Downloads im Hintergrund |
+| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Wiedergabe im Hintergrund |
+| `FOREGROUND_SERVICE_DATA_SYNC` | Offline-Downloads im Hintergrund |
+| `POST_NOTIFICATIONS` | Benachrichtigung für Player und Downloads |
+| `RECEIVE_BOOT_COMPLETED` | Geplanten Abgleich nach Neustart fortsetzen (WorkManager) |
+| `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Intern, nur innerhalb der App (von Android-Bibliotheken) |
+
+Kein Zugriff auf Kontakte, Standort, Kamera, Mikrofon oder deine Dateien. Keine Werbung, kein Tracking. Jedes Release nennt die Berechtigungen, ausgelesen aus genau dieser APK.
 
 ## Rückmeldungen und Fehler
 
