@@ -4,6 +4,10 @@
 
 Android app for [Lyrion Music Server](https://lyrion.org) (formerly Logitech Media Server) – **player and remote control in one**: the phone plays as an LMS player itself and controls all other players in the house.
 
+<p align="center">
+  <img src="images/now-playing.png" alt="LyrionGo – Now playing screen with cover, controls and queue" width="300">
+</p>
+
 What makes LyrionGo special:
 
 1. **Prefetching:** tracks are loaded completely onto the phone, optionally together with the next tracks of the queue. If the network drops on the go, the music simply keeps playing; once it is back, LMS takes over seamlessly.
@@ -57,6 +61,10 @@ Please open an [issue](../../issues/new/choose). For playback problems, attach t
 # LyrionGo – Testversionen
 
 Android-App für [Lyrion Music Server](https://lyrion.org) (früher Logitech Media Server) – **Player und Fernbedienung in einem**: Das Handy spielt selbst als LMS-Player und steuert zugleich alle anderen Player im Haus.
+
+<p align="center">
+  <img src="images/now-playing.png" alt="LyrionGo – Wiedergabe-Ansicht mit Cover, Steuerung und Warteschlange (englische Oberfläche)" width="300">
+</p>
 
 Was LyrionGo besonders macht:
 
